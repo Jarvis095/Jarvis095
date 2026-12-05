@@ -16,66 +16,53 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jarvis095/GitDesk/releases/latest"><img src="https://img.shields.io/badge/Download-GitDesk-238636?style=for-the-badge&logo=GitHub&logoColor=white" alt="Download GitDesk"></a>
+  <a href="https://github.com/Jarvis095/GitDesk/releases/latest"><img src="https://img.shields.io/badge/Get_GitDesk-238636?style=for-the-badge&logo=GitHub&logoColor=white" alt="Download GitDesk"></a>
   <a href="https://github.com/Jarvis095/GitDesk#readme"><img src="https://img.shields.io/badge/Docs-30363d?style=for-the-badge&logo=GitBook&logoColor=white" alt="GitDesk docs"></a>
-  <a href="https://github.com/Jarvis095/GitDesk/issues"><img src="https://img.shields.io/badge/Issues-30363d?style=for-the-badge&logo=GitHub&logoColor=white" alt="GitDesk issues"></a>
+  <a href="https://github.com/Jarvis095/GitDesk/issues"><img src="https://img.shields.io/badge/Report_a_bug-30363d?style=for-the-badge&logo=GitHub&logoColor=white" alt="Report a bug"></a>
 </p>
 
 <h2 align="center">Selected work</h2>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-
-### [Summit Phone](https://github.com/Jarvis095/Summit_Phone)
-FiveM smartphone system: calls, messaging, banking, a camera, social apps and real-time notifications.
-
-`TypeScript` `React`
-
-    </td>
-    <td width="50%" valign="top">
-
-### [inventory](https://github.com/Jarvis095/inventory)
-Grid inventory for QBox and qb-core: weapons with durability, plate armor, backpacks, crafting, shops and vehicle storage.
-
-`TypeScript` `Lua` `React`
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### [anim_recorder](https://github.com/Jarvis095/FiveM-Animation-Recorder)
-Films every emote on a FiveM server into static and animated thumbnails for emote menus, with transparent backgrounds.
-
-`Lua`
-
-    </td>
-    <td width="50%" valign="top">
-
-### [Soundhandler](https://github.com/Jarvis095/Soundhandler)
-3D spatial audio for FiveM using the Web Audio API: positional sound, entity attachment, filters and synced DJ zones.
-
-`TypeScript`
-
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### [MongoDB Wrapper](https://github.com/Jarvis095/MongoDB-Wrapper)
-Connection-pooled FiveM database wrapper, with SQL queries supported alongside MongoDB.
-
-`TypeScript`
-
-    </td>
-    <td width="50%" valign="top">
-
-### [All repositories](https://github.com/Jarvis095?tab=repositories)
-Heist resources, tools and experiments beyond the projects above.
-
-    </td>
-  </tr>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/Jarvis095/Summit_Phone">Summit Phone</a></h3>
+        FiveM smartphone system: calls, messaging, banking, a camera, social apps and real-time notifications.<br>
+        <code>TypeScript</code> <code>React</code>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/Jarvis095/inventory">inventory</a></h3>
+        Grid inventory for QBox and qb-core: weapons with durability, plate armor, backpacks, crafting, shops and vehicle storage.<br>
+        <code>TypeScript</code> <code>Lua</code> <code>React</code>
+      </td>
+    </tr>
+    <tr><td><br></td><td><br></td></tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/Jarvis095/FiveM-Animation-Recorder">anim_recorder</a></h3>
+        Films every emote on a FiveM server into static and animated thumbnails for emote menus, with transparent backgrounds.<br>
+        <code>Lua</code>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/Jarvis095/Soundhandler">Soundhandler</a></h3>
+        3D spatial audio for FiveM using the Web Audio API: positional sound, entity attachment, filters and synced DJ zones.<br>
+        <code>TypeScript</code>
+      </td>
+    </tr>
+    <tr><td><br></td><td><br></td></tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/Jarvis095/MongoDB-Wrapper">MongoDB Wrapper</a></h3>
+        Connection-pooled FiveM database wrapper, with SQL queries supported alongside MongoDB.<br>
+        <code>TypeScript</code>
+      </td>
+      <td width="50%" valign="top">
+        <h3><a href="https://github.com/Jarvis095?tab=repositories">All repositories</a></h3>
+        Heist resources, tools and experiments beyond the projects above.
+      </td>
+    </tr>
+  </tbody>
 </table>
 
 <p align="center"><sub>
