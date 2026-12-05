@@ -85,6 +85,6 @@
 <h2 align="center">Contact</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Discord-stark.jarvis-5865f2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1a1a" alt="Discord: stark.jarvis">
+  <img src="https://img.shields.io/badge/Discord-stark.jarvis.-5865f2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1a1a" alt="Discord: stark.jarvis.">
   <a href="https://github.com/Jarvis095/GitDesk/issues"><img src="https://img.shields.io/badge/Questions,%20bug%20reports%20and%20ideas-GitDesk%20issues-238636?style=for-the-badge&logo=github&logoColor=white" alt="Questions, bug reports and ideas: GitDesk issues"></a>
 </p>
