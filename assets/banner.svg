@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Jarvis095: building GitDesk in Rust, FiveM server systems in Lua and TypeScript">
+  <defs>
+    <clipPath id="card"><rect x="1" y="1" width="878" height="234" rx="18"/></clipPath>
+    <clipPath id="avatar"><circle cx="96" cy="124" r="56"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#3fb950" fill-opacity="0.22"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="dots-mask"><rect width="880" height="236" fill="url(#fade)"/></mask>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="234" rx="18" fill="#141414" stroke="#30363d" stroke-width="2"/>
+  <rect width="880" height="236" fill="url(#dots)" clip-path="url(#card)" mask="url(#dots-mask)"/>
+
+  <circle cx="96" cy="124" r="63" fill="none" stroke="#3fb950" stroke-width="3"/>
+  <image x="40" y="68" width="112" height="112" xlink:href="data:image/png;base64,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7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MiO7MhuV3aVZJrsyI7syI7syI7syI7sLsvO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7MzO7N7NrtmtgwEAAAAEYv7WPcK4WYzsyI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7syI7s4rK77MZuHZoAAAJhGC02lzQ4lsEl7aYbQBBReZeu//D4YAc72MEOdrCDHexgBzvYwQ52sIPdJdileNzytdHj/edqLvHayEYnNlJ2yk7ZKTtlt7PsYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwe5V7Ca7dVACAAACQRD7l70Ivuzgwfw2wbCwgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexg9wa7SXLt7Jyds3N2zs7ZOTtn5+yazw52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72MEOdrCDHexgBzvYwQ52sIMd7GAHO9jBDnawgx3sYAc72HVi5+ycnbNzds7O2Tk7Z+fsnJ2zc3bOztk5O2fn7Jyds3N2jWe3AwBESR/0j1O8SQAAAABJRU5ErkJggg==" clip-path="url(#avatar)"/>
+
+  <text x="184" y="76" font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="16" fill="#8b949e"><tspan fill="#56d364">$</tspan> whoami</text>
+  <text x="184" y="125" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#f0f6fc">Building GitDesk in Rust</text>
+  <text x="184" y="157" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#9198a1">FiveM server systems in Lua &amp; TypeScript</text>
+
+  <g font-family="Cascadia Code, Consolas, Menlo, monospace" font-size="12" text-anchor="middle">
+    <g fill="#1c2128" stroke="#3d444d">
+      <rect x="184" y="178" width="52" height="22" rx="11"/>
+      <rect x="244" y="178" width="56" height="22" rx="11"/>
+      <rect x="308" y="178" width="52" height="22" rx="11"/>
+      <rect x="368" y="178" width="92" height="22" rx="11"/>
+      <rect x="468" y="178" width="64" height="22" rx="11"/>
+    </g>
+    <g fill="#c9d1d9">
+      <text x="210" y="193">Rust</text>
+      <text x="272" y="193">GPUI</text>
+      <text x="334" y="193">Lua</text>
+      <text x="414" y="193">TypeScript</text>
+      <text x="500" y="193">React</text>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#3fb950" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round">
+    <path d="M700 38 V196"/>
+    <path d="M700 64 C 736 64, 736 92, 770 92 V170"/>
+    <path d="M770 170 C 736 170, 736 196, 700 196"/>
+    <path d="M836 44 V196" stroke-dasharray="3 7"/>
+  </g>
+  <g fill="#141414" stroke="#3fb950" stroke-width="2.5">
+    <circle cx="700" cy="64" r="6"/>
+    <circle cx="700" cy="130" r="6"/>
+    <circle cx="770" cy="130" r="6"/>
+    <circle cx="836" cy="130" r="6"/>
+  </g>
+  <circle cx="700" cy="196" r="7" fill="#3fb950"/>
+</svg>
