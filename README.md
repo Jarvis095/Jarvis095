@@ -1,5 +1,22 @@
 <img src="assets/banner.svg" width="880" alt="Jarvis095 builds GitDesk in Rust and writes FiveM server systems in Lua and TypeScript">
 
+<p align="center">
+  <img height="200" src="https://github-readme-stats-sigma.vercel.app/api?username=Jarvis095&show_icons=true&hide_border=true&bg_color=141414&border_color=30363d&title_color=56d364&text_color=c9d1d9&icon_color=56d364&ring_color=30363d" alt="GitHub stats for Jarvis095">
+  <img height="200" src="https://streak-stats.demolab.com/?user=Jarvis095&background=141414&hide_border=true&bg_color=141414&border_color=30363d&title_color=56d364&text_color=c9d1d9&icon_color=56d364&ring_color=30363d&fire=56d364&currStreakLabel=56d364&currStreakNum=c9d1d9&sideLabels=c9d1d9&sideNums=c9d1d9&dates=c9d1d9" alt="GitHub streak for Jarvis095">
+</p>
+
+<h2 align="center">Stack</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-dea584?style=for-the-badge&logo=rust&logoColor=1a1a1a" alt="Rust">
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Lua-00007f?style=for-the-badge&logo=lua&logoColor=white" alt="Lua">
+  <img src="https://img.shields.io/badge/React-61dafb?style=for-the-badge&logo=react&logoColor=1a1a1a" alt="React">
+  <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=1a1a1a" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/MongoDB-47a248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 <h2 align="center">What I'm building</h2>
 
 <a href="https://github.com/Jarvis095/GitDesk">
@@ -65,6 +82,9 @@
   </tbody>
 </table>
 
-<p align="center"><sub>
-  Questions, bug reports and ideas: <a href="https://github.com/Jarvis095/GitDesk/issues">GitDesk issues</a> · Discord <code>stark.jarvis</code>
-</sub></p>
+<h2 align="center">Contact</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord-stark.jarvis-5865f2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1a1a" alt="Discord: stark.jarvis">
+  <a href="https://github.com/Jarvis095/GitDesk/issues"><img src="https://img.shields.io/badge/Questions,%20bug%20reports%20and%20ideas-GitDesk%20issues-238636?style=for-the-badge&logo=github&logoColor=white" alt="Questions, bug reports and ideas: GitDesk issues"></a>
+</p>
