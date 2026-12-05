@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" width="880" alt="Jarvis095 builds GitDesk in Rust and writes FiveM server systems in Lua and TypeScript">
 
 <p align="center">
-  <img height="200" src="https://github-readme-stats-sigma.vercel.app/api?username=Jarvis095&show_icons=true&hide_border=true&bg_color=141414&border_color=30363d&title_color=56d364&text_color=c9d1d9&icon_color=56d364&ring_color=30363d" alt="GitHub stats for Jarvis095">
+  <img height="200" src="https://github-stats.vercel.app/api?username=Jarvis095&show_icons=true&hide_border=true&bg_color=141414&border_color=30363d&title_color=56d364&text_color=c9d1d9&icon_color=56d364&ring_color=30363d" alt="GitHub stats for Jarvis095">
   <img height="200" src="https://streak-stats.demolab.com/?user=Jarvis095&background=141414&hide_border=true&bg_color=141414&border_color=30363d&title_color=56d364&text_color=c9d1d9&icon_color=56d364&ring_color=30363d&fire=56d364&currStreakLabel=56d364&currStreakNum=c9d1d9&sideLabels=c9d1d9&sideNums=c9d1d9&dates=c9d1d9" alt="GitHub streak for Jarvis095">
 </p>
 
